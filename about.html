@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About and documentation for Premier League Hub — API, endpoints, how to use, and known limits.">
+  <title>About / Docs — Premier League Hub</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">&#9917; Premier League Hub</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="about.html">About / Docs</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4">
+    <h1 class="mb-3">About &amp; Documentation</h1>
+    <p class="lead">Premier League Hub is a final-project web app that fetches live soccer data from
+      <a href="https://www.thesportsdb.com/">TheSportsDB</a> and displays it with HTML, Bootstrap 5 and Vanilla JavaScript — no JavaScript framework, no build step.</p>
+    <p><strong>Author:</strong> Kirilos Youssef (Kero) — CUNY College of Staten Island — GitHub: <a href="https://github.com/Kero-youssef22">Kero-youssef22</a><br>
+      <strong>Live site:</strong> <a href="https://kero-youssef22.github.io/index.html">https://kero-youssef22.github.io/index.html</a><br>
+      <strong>Repo:</strong> <a href="https://github.com/Kero-youssef22/kero-youssef22.github.io">https://github.com/Kero-youssef22/kero-youssef22.github.io</a></p>
+
+    <section class="mb-4" aria-labelledby="howTo">
+      <h2 id="howTo" class="h3">How to use the app</h2>
+      <ol>
+        <li><strong>Home page (<code>index.html</code>):</strong> the team grid loads from the API. Use the search box to find a team by name, and sort by name (A–Z or Z–A).</li>
+        <li><strong>Team page (<code>team.html?id=133604</code>):</strong> click any team card to open its detail page — badge, stadium, location, founded year, club description, and the squad. On the squad, search by player name and filter by position (Goalkeeper / Defender / Midfield / Forward / Staff).</li>
+        <li><strong>Try it with Arsenal:</strong> <a href="team.html?id=133604">team.html?id=133604</a>.</li>
+      </ol>
+    </section>
+
+    <section class="mb-4" aria-labelledby="apiInfo">
+      <h2 id="apiInfo" class="h3">The API</h2>
+      <p><strong>TheSportsDB</strong> — a community sports database with a free JSON API. Documentation: <a href="https://www.thesportsdb.com/documentation">thesportsdb.com/documentation</a></p>
+      <ul>
+        <li><strong>Base URL:</strong> <code>https://www.thesportsdb.com/api/v1/json/123/</code></li>
+        <li><strong>Authentication:</strong> the free key is the number <code>123</code> in the URL path. No signup, no secret key — the key is public by design.</li>
+        <li><strong>Rate limit (free):</strong> 30 requests per minute. If you hit it the API returns HTTP 429 and this app shows a "wait a minute and retry" message instead of a blank page.</li>
+        <li><strong>League:</strong> English Premier League.</li>
+      </ul>
+
+      <h3 class="h4">Endpoints used — exactly 2 (the assignment needs at least 2)</h3>
+      <div class="table-responsive">
+        <table class="table table-bordered table-sm align-middle">
+          <thead class="table-dark"><tr><th scope="col">Endpoint</th><th scope="col">Used on</th><th scope="col">What it returns</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><code>search_all_teams.php?l=English_Premier_League</code><br><small class="text-muted">https://www.thesportsdb.com/api/v1/json/123/search_all_teams.php?l=English_Premier_League</small></td>
+              <td>Home + team page</td>
+              <td>All teams in the league (badge, name, stadium, location, founded year, description). The team page finds its team by ID in this same list.</td>
+            </tr>
+            <tr>
+              <td><code>lookup_all_players.php?id=&lt;team id&gt;</code><br><small class="text-muted">https://www.thesportsdb.com/api/v1/json/123/lookup_all_players.php?id=133604</small></td>
+              <td>Team page</td>
+              <td>A team's squad: player name, position, shirt number, nationality, photo. Arsenal includes Bukayo Saka (#7) and Ben White (#4).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small text-muted">That is it — no other API calls. The home page makes 1 request; a team page makes 2. Search and sort are done in your browser over data already loaded.</p>
+      <p class="small text-muted"><strong>Speed — instant first load, even with no network:</strong> both API responses are very large (descriptions in many languages, long player bios), so waiting for the download before showing anything made the first load feel very slow — and on <code>file://</code> the download never started at all, leaving only skeleton cards. The app now renders an embedded saved team list (<code>FALLBACK_TEAMS</code> in <code>app.js</code> / <code>team.js</code>, copied verbatim from <code>data/teams.json</code>) <strong>synchronously on page load, before any fetch</strong> — the 20 teams are on screen and the spinner is hidden immediately, even if every fetch fails. Then it loads a cleaned local copy in the background: <code>data/teams.json</code> (~13 KB) holds just the 20 Premier League teams, with only the fields the UI uses — <code>idTeam</code>, <code>strTeam</code>, <code>strBadge</code>, <code>strStadium</code>, <code>intFormedYear</code>, <code>strLocation</code>, <code>strLeague</code>, and a short English description (first 300 characters of <code>strDescriptionEN</code>). No other languages, no fanart/logo/banner/social fields, no other leagues. It was built from live TheSportsDB responses read on 2026-12-03 — badge URLs, stadiums and founded years are copied from the API, never invented. The live API then runs in the background and merges fresh data into the same 20 teams. If the download fails, the saved list stays on screen with a Retry button. It also saves only the small fields it uses in your browser (<code>localStorage</code>) for 10 minutes — the team list and each squad — so repeat visits are instant even in a new tab. After 10 minutes it fetches fresh data. One honest detail: the live team list on the free key returns only 10 teams and includes Coventry City, so the live refresh <em>updates</em> the 20 saved teams instead of replacing them.</p>
+    </section>
+
+    <section class="mb-4" aria-labelledby="techStack">
+      <h2 id="techStack" class="h3">Technology &amp; file structure</h2>
+      <ul>
+        <li><strong>HTML</strong> — semantic pages, <code>index.html</code>, <code>team.html</code>, <code>about.html</code>.</li>
+        <li><strong>Bootstrap 5.3.3 via CDN</strong> — navbar, cards, grid, alerts, spinners, badges.</li>
+        <li><strong>Vanilla JavaScript only</strong> — <code>app.js</code> (home) and <code>team.js</code> (detail). All data is fetched with <code>fetch()</code>; no framework, no build step.</li>
+        <li><strong>Custom CSS</strong> — <code>styles.css</code> (team cards, badges, player photos).</li>
+      </ul>
+      <pre class="bg-light border rounded p-3 small">final-project-soccer/
+├── index.html      Home: team grid + search by name / sort by name
+├── team.html       Team detail: ?id=&lt;team id&gt; (e.g. ?id=133604 Arsenal)
+├── about.html      This documentation page
+├── app.js          Home-page logic (fetch, render, search, sort)
+├── team.js         Team-page logic (fetch, render, squad search/filter)
+├── data/teams.json Cleaned team list (20 teams, UI fields only) — loads first
+├── styles.css      Small custom styles on top of Bootstrap
+├── .nojekyll       Tells GitHub Pages not to run Jekyll (serves files as-is)
+└── README.md       Full documentation (this same content, plus deploy steps)</pre>
+    </section>
+
+    <section class="mb-4" aria-labelledby="limits">
+      <h2 id="limits" class="h3">Known limitations (honest list)</h2>
+      <ul>
+        <li><strong>Team list is a cleaned snapshot, refreshed live:</strong> <code>data/teams.json</code> holds the 20 teams; the live team list on the free key returns only 10 teams and includes Coventry City, so the live refresh updates those 20 instead of replacing them. The API lists Burnley, West Ham United and Wolverhampton Wanderers under the Championship (relegated after 2025-26) — each team shows the league exactly as the API returns it.</li>
+        <li><strong>Squad lists include staff:</strong> the squad endpoint returns coaches as well as players. The position filter lets you narrow it down.</li>
+        <li><strong>Free-key rate limit:</strong> 30 requests/minute, shared by everyone using key <code>123</code>. Home = 1 request; team page = 2. If the limit is hit, the app shows a clear error and a Retry button instead of a blank page.</li>
+        <li><strong>Data can be stale or quirky:</strong> TheSportsDB is community-edited. Team details are shown exactly as returned — this app adds no data of its own.</li>
+      </ul>
+    </section>
+
+    <section class="mb-5" aria-labelledby="runLocal">
+      <h2 id="runLocal" class="h3">Run it locally &amp; deploy</h2>
+      <p><strong>Locally:</strong> from this folder run <code>python3 -m http.server 8000</code> (or any static server), then open <code>http://localhost:8000/index.html</code>. Opening <code>index.html</code> directly from disk also works in most browsers, but a local server is the reliable way to test <code>fetch()</code>.</p>
+      <p><strong>How to open it — do NOT just double-click <code>index.html</code> in a file preview, and do NOT open it in the Muse file preview: multi-page links only work in a real browser over http.</strong> Run <code>python3 -m http.server 8000</code> in this folder and open <code>http://localhost:8000/index.html</code>, or push to GitHub Pages and open <code>https://kero-youssef22.github.io/index.html</code> — that is why it can work on a phone browser and not in a laptop file preview. In a file preview the <code>team.html?id=...</code> link has nowhere to navigate to, so pressing a team appears to do nothing. Every team card now also has a visible "View squad →" button (a plain link, not a JavaScript click handler).</p>
+      <p><strong>GitHub Pages:</strong> push these files to the <code>kero-youssef22.github.io</code> repository (see <code>README.md</code> for the exact commands), then enable Pages in Settings &rarr; Pages &rarr; Deploy from branch &rarr; <code>main</code> / <code>/ (root)</code>. The site is live at <code>https://kero-youssef22.github.io/index.html</code>.</p>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white-50 py-4">
+    <div class="container small">
+      <p class="mb-1"><strong class="text-white">Premier League Hub</strong> — Final Project (REST API + HTML + Bootstrap + Vanilla JavaScript)</p>
+      <p class="mb-1">By Kirilos Youssef (Kero) &middot; CUNY College of Staten Island &middot; GitHub: <a class="link-light" href="https://github.com/Kero-youssef22">Kero-youssef22</a></p>
+      <p class="mb-0">Data: <a class="link-light" href="https://www.thesportsdb.com/">TheSportsDB</a> — free API key <code>123</code>.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
