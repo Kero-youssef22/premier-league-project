@@ -1,0 +1,205 @@
+{
+  "source": "TheSportsDB, free key 123 — search_all_teams.php?l=English_Premier_League (9 teams) + per-team lookups for the other 11, read live 2026-12-03. Cleaned copy: only the fields the UI uses.",
+  "teams": [
+    {
+      "idTeam": "133604",
+      "intFormedYear": "1892",
+      "strBadge": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png",
+      "strDescriptionEN": "Arsenal Football Club is a professional football club based in Islington, London, England, that plays in the Premier League, the top flight of English football. The club has won 13 League titles, a record 13 FA Cups, 2 League Cups, 15 FA Community Shields, 1 League Centenary Trophy, 1 UEFA Cup Winne",
+      "strLeague": "English Premier League",
+      "strLocation": "Holloway, London, England",
+      "strStadium": "Emirates Stadium",
+      "strTeam": "Arsenal"
+    },
+    {
+      "idTeam": "133601",
+      "intFormedYear": "1874",
+      "strBadge": "https://r2.thesportsdb.com/images/media/team/badge/uwzw561787679026.png",
+      "strDescriptionEN": "Aston Villa Football Club is a professional football club based in Aston, Birmingham, England. The club competes in the Premier League, the top tier of the English football league system. Founded in 1874, they have played at their home ground, Villa Park, since 1897. Aston Villa are one of the oldes",
+      "strLeague": "English Premier League",
+      "strLocation": "Aston, Birmingham",
+      "strStadium": "Villa Park",
+      "strTeam": "Aston Villa"
+    },
+    {
+      "idTeam": "134301",
+      "intFormedYear": "1890",
+      "strBadge": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png",
+      "strDescriptionEN": "AFC Bournemouth is a professional football club based in Kings Park, Boscombe, a suburb of Bournemouth, Dorset, England. The club compete in the Premier League, the top tier of English football. Formed in 1899 as Boscombe St. John's Institute, the club adopted their current name in 1971.",
+      "strLeague": "English Premier League",
+      "strLocation": "AFCB, Bournemouth, England",
+      "strStadium": "Vitality Stadium",
+      "strTeam": "Bournemouth"
+    },
+    {
+      "idTeam": "134355",
+      "intFormedYear": "1889",
+      "strBadge": "https://r2.thesportsdb.com/images/media/team/badge/grv1aw1546453779.png",
+      "strDescriptionEN": "Brentford Football Club is a professional football club based in Brentford, West London, England. They currently compete in the Premier League, the highest tier of English football, having gained promotion via the playoffs at the end of the 2020–21 Championship season. Nicknamed \"the Bees\", the club",
+      "strLeague": "English Premier League",
+      "strLocation": "Brentford, London, England",
+      "strStadium": "Brentford Community Stadium",
+      "strTeam": "Brentford"
+    },
+    {
+      "idTeam": "133619",
+      "intFormedYear": "1901",
+      "strBadge": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png",
+      "strDescriptionEN": "Brighton & Hove Albion Football Club, commonly referred to as Brighton, is a professional football club based in Brighton and Hove, East Sussex, England. The club competes in the Premier League, the top tier of English football. The club's home ground is the Falmer Stadium.",
+      "strLeague": "English Premier League",
+      "strLocation": "Falmer, Brighton, East Sussex, England",
+      "strStadium": "American Express Stadium",
+      "strTeam": "Brighton and Hove Albion"
+    },
+    {
+      "idTeam": "133623",
+      "intFormedYear": "1882",
+      "strBadge": "https://r2.thesportsdb.com/images/media/team/badge/ql7nl31686893820.png",
+      "strDescriptionEN": "Burnley Football is a professional football club based in Burnley, Lancashire, England. The team compete in the EFL Championship, the second tier of English football, following relegation from the Premier League in the 2025–26 season. Founded on 18 May 1882, it was one of the first to become profess",
+      "strLeague": "English League Championship",
+      "strLocation": "Burnley, Lancashire",
+      "strStadium": "Turf Moor",
+      "strTeam": "Burnley"
+    },
+    {
+      "idTeam": "133610",
+      "intFormedYear": "1905",
+      "strBadge": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png",
+      "strDescriptionEN": "Chelsea Football Club are a professional football club based in Fulham, London, who play in the Premier League, the highest level of English football. Founded in 1905, the club have spent most of their history in the top tier of English football. The club's home ground is the 41,837-seat Stamford Br",
+      "strLeague": "English Premier League",
+      "strLocation": "Fulham, London",
+      "strStadium": "Stamford Bridge",
+      "strTeam": "Chelsea"
+    },
+    {
+      "idTeam": "133632",
+      "intFormedYear": "1905",
+      "strBadge": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png",
+      "strDescriptionEN": "Crystal Palace Football Club is an English professional football club based in South Norwood, London. They currently play in the highest level in English football, the Premier League. Since 1964, the club have mostly played in the top two leagues of English football. The club was founded in 1905 at",
+      "strLeague": "English Premier League",
+      "strLocation": "South Norwood, London",
+      "strStadium": "Selhurst Park",
+      "strTeam": "Crystal Palace"
+    },
+    {
+      "idTeam": "133615",
+      "intFormedYear": "1878",
+      "strBadge": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png",
+      "strDescriptionEN": "Everton Football Club is a professional association football club based in Liverpool, England. The club competes in the Premier League, the top tier of English football. Founded in 1878, the club was a founding member of the Football League in 1888, and was a founding member of the Premier League in",
+      "strLeague": "English Premier League",
+      "strLocation": "Walton, Liverpool",
+      "strStadium": "Hill Dickinson Stadium",
+      "strTeam": "Everton"
+    },
+    {
+      "idTeam": "133600",
+      "intFormedYear": "1879",
+      "strBadge": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png",
+      "strDescriptionEN": "Fulham Football Club is a professional football club based in Fulham, West London, England. The club competes in the Premier League, the top tier of English football. Founded in 1879, they are London's oldest football club playing professionally.",
+      "strLeague": "English Premier League",
+      "strLocation": "Fulham, London, England",
+      "strStadium": "Craven Cottage",
+      "strTeam": "Fulham"
+    },
+    {
+      "idTeam": "133635",
+      "intFormedYear": "1919",
+      "strBadge": "https://r2.thesportsdb.com/images/media/team/badge/jcgrml1756649030.png",
+      "strDescriptionEN": "Leeds United Football Club is a professional football club based in Leeds, West Yorkshire, England. The club competes in the Premier League, the top tier of English football. The club was formed in 1919 following the disbanding of Leeds City F.C. by the Football League and took over their Elland Roa",
+      "strLeague": "English Premier League",
+      "strLocation": "Beeston, Leeds, England",
+      "strStadium": "Elland Road",
+      "strTeam": "Leeds United"
+    },
+    {
+      "idTeam": "133602",
+      "intFormedYear": "1892",
+      "strBadge": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png",
+      "strDescriptionEN": "Liverpool Football Club is a professional football club based in Liverpool, England, that competes in the Premier League, the top tier of English football. Founded in 1892, the club joined the Football League the following year and has played at Anfield since its formation.",
+      "strLeague": "English Premier League",
+      "strLocation": "Anfield, Liverpool",
+      "strStadium": "Anfield",
+      "strTeam": "Liverpool"
+    },
+    {
+      "idTeam": "133613",
+      "intFormedYear": "1880",
+      "strBadge": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png",
+      "strDescriptionEN": "Manchester City Football Club is an English football club based in Manchester that competes in the Premier League, the top flight of English football. Founded in 1880 as St. Mark's (West Gorton), it became Ardwick Association Football Club in 1887 and Manchester City in 1894. The club's home ground",
+      "strLeague": "English Premier League",
+      "strLocation": "Etihad Campus, Manchester",
+      "strStadium": "Etihad Stadium",
+      "strTeam": "Manchester City"
+    },
+    {
+      "idTeam": "133612",
+      "intFormedYear": "1878",
+      "strBadge": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png",
+      "strDescriptionEN": "Manchester United Football Club is an English professional football club, based in Old Trafford, Greater Manchester that plays in the Premier League. Founded as Newton Heath LYR Football Club in 1878, the club changed its name to Manchester United in 1902 and moved to Old Trafford in 1910. They are",
+      "strLeague": "English Premier League",
+      "strLocation": "Trafford, Greater Manchester",
+      "strStadium": "Old Trafford",
+      "strTeam": "Manchester United"
+    },
+    {
+      "idTeam": "134777",
+      "intFormedYear": "1892",
+      "strBadge": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png",
+      "strDescriptionEN": "Newcastle United Football Club (often abbreviated to NUFC) is an English professional association football club based in Newcastle upon Tyne. The club was founded in 1892 by the merger of Newcastle East End and Newcastle West End, and has played at its current home ground, St James' Park, ever since",
+      "strLeague": "English Premier League",
+      "strLocation": "Newcastle upon Tyne",
+      "strStadium": "St James Park",
+      "strTeam": "Newcastle United"
+    },
+    {
+      "idTeam": "133720",
+      "intFormedYear": "1865",
+      "strBadge": "https://r2.thesportsdb.com/images/media/team/badge/sar2y41781740886.png",
+      "strDescriptionEN": "Nottingham Forest Football Club is a professional football club based in West Bridgford, Nottinghamshire, England. The club competes in the Premier League, the top tier of English football. The club, often referred to simply as Forest or Nottm Forest have played home matches at the City Ground since",
+      "strLeague": "English Premier League",
+      "strLocation": "City Ground, Nottingham",
+      "strStadium": "City Ground",
+      "strTeam": "Nottingham Forest"
+    },
+    {
+      "idTeam": "133603",
+      "intFormedYear": "1879",
+      "strBadge": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png",
+      "strDescriptionEN": "Sunderland Association Football Club is an English professional football club based in Sunderland that plays in the Premier League. Since its formation in 1879, the club has won six First Division titles—in 1892, 1893, 1895, 1902, 1913, and 1936, the FA Cup twice, in 1937 and 1973 and the FA Communi",
+      "strLeague": "English Premier League",
+      "strLocation": "Sunderland, Tyne and Wear",
+      "strStadium": "Stadium of Light",
+      "strTeam": "Sunderland"
+    },
+    {
+      "idTeam": "133616",
+      "intFormedYear": "1882",
+      "strBadge": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png",
+      "strDescriptionEN": "Tottenham Hotspur Football Club, commonly referred to as simply Tottenham or Spurs, is a professional football club based in Tottenham, North London, England. The club itself has stated that it should always be called \"Tottenham Hotspur\" or \"Spurs\", as Tottenham is the area of London and not the nam",
+      "strLeague": "English Premier League",
+      "strLocation": "Bill Nicholson Way, Tottenham, London",
+      "strStadium": "Tottenham Hotspur Stadium",
+      "strTeam": "Tottenham Hotspur"
+    },
+    {
+      "idTeam": "133636",
+      "intFormedYear": "1895",
+      "strBadge": "https://r2.thesportsdb.com/images/media/team/badge/yutyxs1467459956.png",
+      "strDescriptionEN": "West Ham United Football Club is a professional football club based in Stratford, East London, England. The club will compete in the EFL Championship in the 2026–27 season following relegation from the Premier League. The club was founded in 1895 as Thames Ironworks and reformed in 1900 as West Ham",
+      "strLeague": "English League Championship",
+      "strLocation": "London Stadium, Queen Elizabeth Olympic Park, London",
+      "strStadium": "London Stadium",
+      "strTeam": "West Ham United"
+    },
+    {
+      "idTeam": "133599",
+      "intFormedYear": "1877",
+      "strBadge": "https://r2.thesportsdb.com/images/media/team/badge/u9qr031621593327.png",
+      "strDescriptionEN": "Wolverhampton Wanderers Football Club commonly referred to as Wolves, is a professional football club based in Wolverhampton, England. The club competes in the EFL Championship, the second tier of English football, following relegation from the Premier League in the 2025–26 season. The club was orig",
+      "strLeague": "English League Championship",
+      "strLocation": "Waterloo Road, Wolverhampton, England",
+      "strStadium": "Molineux Stadium",
+      "strTeam": "Wolverhampton Wanderers"
+    }
+  ]
+}
